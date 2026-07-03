@@ -25,6 +25,7 @@
 #ifndef __PNGLE_H__
 #define __PNGLE_H__
 
+#include <stddef.h>
 #include <stdint.h>
 
 #ifdef __cplusplus
